@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ae25pjGfYCAhNbKetz4+6A62Stdvu+SNfM4ilLe57jSCcG5W6WfQ0astkbt3bjWpHkOL/UodCYKv/Ong2TPhrQ==",
+  "success": true,
+  "projectFilePath": "/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Week6StringsAndArrays/Week6StringsAndArrays.csproj",
+  "expectedPackageFiles": [
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

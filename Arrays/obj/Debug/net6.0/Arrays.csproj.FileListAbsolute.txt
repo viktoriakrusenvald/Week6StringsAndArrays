@@ -1,0 +1,15 @@
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/bin/Debug/net6.0/Arrays
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/bin/Debug/net6.0/Arrays.deps.json
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/bin/Debug/net6.0/Arrays.runtimeconfig.json
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/bin/Debug/net6.0/Arrays.dll
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/bin/Debug/net6.0/Arrays.pdb
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.csproj.AssemblyReference.cache
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.AssemblyInfoInputs.cache
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.AssemblyInfo.cs
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.csproj.CoreCompileInputs.cache
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.dll
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/refint/Arrays.dll
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.pdb
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/Arrays.genruntimeconfig.cache
+/Users/viktoriakrusenvald/Projects/Week6StringsAndArrays/Arrays/obj/Debug/net6.0/ref/Arrays.dll
